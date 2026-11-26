@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0A1931;
+  --navy-80: #13294E;
+  --navy-60: #1A3A6B;
+  --gold: #C9A86A;
+  --gold-dark: #A88A52;
+  --gold-light: #F2E6CC;
+  --paper: #FCFBF8;
+  --paper-2: #F6F1E7;
+  --ink: #0A1931;
+  --ink-2: #3A4A64;
+  --line: #E8E0D0;
+  --success: #1A7A4C;
+}
+
+* { font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif; }
+h1,h2,h3 { font-family: "Fraunces", Georgia, serif; letter-spacing: -0.02em; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0A1931;
+    --paper-2: #102447;
+    --ink: #F6F1E7;
+    --ink-2: #A8B5CB;
+    --line: #1E355E;
+  }
+}
